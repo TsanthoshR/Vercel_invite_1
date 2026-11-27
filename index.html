@@ -16,9 +16,6 @@
     --betel: #2E4637;
     --betel-deep: #203127;
     --betel-light: #37523F;
-    --plum-deep: #2B1A3D;
-    --plum: #42265A;
-    --plum-light: #553273;
     --marigold: #E8A23A;
     --marigold-hover: #F1B150;
     --paper: #FBFBF8;
@@ -122,7 +119,7 @@
     position: absolute;
     inset: 0;
     z-index: 1;
-    background: var(--plum-deep);
+    background: var(--betel-deep);
     border-radius: 5px;
     box-shadow: 0 2.25rem 3.5rem -1.5rem rgba(14, 28, 19, .5);
     transition: transform .6s cubic-bezier(.5, 0, .75, 0), opacity .5s ease;
@@ -163,7 +160,7 @@
   .pocket-sides {
     position: absolute;
     inset: 0;
-    background: var(--plum);
+    background: var(--betel);
     border-radius: 0 0 5px 5px;
     clip-path: polygon(0 0, 50% 54%, 100% 0, 100% 100%, 0 100%);
   }
@@ -171,7 +168,7 @@
   .pocket-bottom {
     position: absolute;
     inset: 0;
-    background: var(--plum-light);
+    background: var(--betel-light);
     border-radius: 0 0 5px 5px;
     clip-path: polygon(0 100%, 50% 50%, 100% 100%);
   }
@@ -191,7 +188,7 @@
   .flap-face { position: absolute; inset: 0; backface-visibility: hidden; -webkit-backface-visibility: hidden; }
   .flap-face span { position: absolute; inset: 0; clip-path: polygon(0 0, 100% 0, 50% 100%); }
   .flap-outer { filter: drop-shadow(0 2px 2.5px rgba(0, 0, 0, .3)); }
-  .flap-outer span { background: var(--plum); }
+  .flap-outer span { background: var(--betel); }
   .flap-inner { transform: rotateX(180deg); opacity: 0; }
   .flap-inner span {
     background:
